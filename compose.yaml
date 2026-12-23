@@ -1,0 +1,14 @@
+services:
+  repos:
+    image: ghcr.io/hutsonlabs/repos:${REPOS_TAG:-latest}
+    container_name: repos
+    ports:
+      - "3000:3000"
+      - "2222:2222"
+    env_file: .env
+    volumes:
+      - repos-data:/data
+    restart: unless-stopped
+
+volumes:
+  repos-data:

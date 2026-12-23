@@ -32,7 +32,7 @@ docker compose up -d
 
 Then open <http://localhost:3000/> and sign in as the admin user you set in `.env`.
 
-The image is published for `linux/amd64` and `linux/arm64`:
+The image is published for `linux/amd64`:
 
 ```sh
 docker pull ghcr.io/hutsonlabs/repos:latest
